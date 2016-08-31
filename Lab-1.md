@@ -2,13 +2,18 @@
 
 For this lab, we had to create a program that both counted the words in a text document and sorted them.
 
+The tutorial 1 folder can be found:
+https://github.com/Feronis/RTBigData/tree/master/Tutorial1
+
+where my code is in the src folder and output/input is in the documenation.
+
 The code for this lab can be found here:
-https://github.com/Feronis/RTBigData/blob/master/src/scalaTest.sc
+https://github.com/Feronis/RTBigData/blob/master/Tutorial1/src/sparkTest.scala
 
 The input file can be found here(it's all of shakespeare's works):
-https://github.com/Feronis/RTBigData/blob/master/documentation/pg100.txt
+https://github.com/Feronis/RTBigData/blob/master/Tutorial1/documentation/pg100.txt
 
 The output file(s) can be found here:
-https://github.com/Feronis/RTBigData/blob/master/documentation/output1.txt
-https://github.com/Feronis/RTBigData/blob/master/documentation/output2.txt
+https://github.com/Feronis/RTBigData/blob/master/Tutorial1/documentation/output1.txt
+https://github.com/Feronis/RTBigData/blob/master/Tutorial1/documentation/output2.txt
 
