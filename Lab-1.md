@@ -13,7 +13,9 @@ https://github.com/Feronis/RTBigData/blob/master/Tutorial1/src/sparkTest.scala
 The input file can be found here(it's all of shakespeare's works):
 https://github.com/Feronis/RTBigData/blob/master/Tutorial1/documentation/pg100.txt
 
-The output file(s) can be found here:
+For the output, I sorted the word-count pairs alphabetically.  There is commented coded that will sort 
+them by count as well.  The output for the latter isn't shown.
+The output file(s) for alphabetical sorting can be found here:  
 https://github.com/Feronis/RTBigData/blob/master/Tutorial1/documentation/output1.txt
 https://github.com/Feronis/RTBigData/blob/master/Tutorial1/documentation/output2.txt
 
