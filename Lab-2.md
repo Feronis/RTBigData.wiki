@@ -20,4 +20,14 @@ The output for creating new Shakespeare can be found here:
 https://github.com/Feronis/RTBigData/blob/master/Tutorial2/src/output/newShakespeare.txt
 
 The figure of the map reduction framework of these actions and transforms can be found here:
-<<>>
+https://github.com/Feronis/RTBigData/blob/master/Tutorial2/MapReductionGraph/MapReductionSchema.pdf
+
+The graph is split up into 4 components as it was pretty big.
+We take in the data, and split it up into lines, we then apply a filter to each partition that either lets it through or not to make the aLines RDD. (image 1)
+
+This is then split up and have a word count performed on it, mapping each word to a value, shuffling the values around, and then reducing them. (image 2)
+
+This RDD is then run through an intersection that either lets the partition continue or not creating the SameWords RDD.
+This is then counted for one part of our program (image 3)
+
+And also applied a sample action is applied to pick some of the words for the newShakespeare array<string> which is outputed. (image 4)
