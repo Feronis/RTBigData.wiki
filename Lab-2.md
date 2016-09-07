@@ -9,6 +9,9 @@ I also wanted to make a "newShakespeare" part where it emits random common (shar
 The code for this assignment can be found here:
 https://github.com/Feronis/RTBigData/blob/master/Tutorial2/src/main/scala/sparkTransformsAndActions.scala
 
+The input is the same as last tutorial and can be found here:
+https://github.com/Feronis/RTBigData/blob/master/Tutorial1/documentation/pg100.txt
+
 The output of the same shared between the lines can be found here:
 https://github.com/Feronis/RTBigData/blob/master/Tutorial2/src/output/SameWords/part-00000
 https://github.com/Feronis/RTBigData/blob/master/Tutorial2/src/output/SameWords/part-00001
